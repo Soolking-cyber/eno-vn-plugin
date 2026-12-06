@@ -11,7 +11,8 @@
     {
       "name": "eno-vn",
       "source": "cursor",
-      "description": "Manage your eno.vn storefront: listings, catalogue sync, analytics and webhooks."
+      "description": "Search eno.vn and run your eno.vn shop: listings, catalogue sync, views and leads, ad results and webhooks.",
+      "version": "2.0.0"
     }
   ]
 }

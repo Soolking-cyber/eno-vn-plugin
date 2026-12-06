@@ -1,10 +1,10 @@
 {
   "name": "eno-vn",
   "displayName": "eno.vn",
-  "version": "1.0.0",
-  "description": "Manage your eno.vn storefront from Cursor: create and edit listings, sync a catalogue, read views and leads, and manage webhooks, through eno.vn's hosted MCP server.",
+  "version": "2.0.0",
+  "description": "Search eno.vn, a marketplace in Vietnam, and run your eno.vn shop from your coding agent: find listings to buy or rent, post and edit listings, sync a catalogue, read views, leads and ad results, and manage webhooks, through eno.vn's hosted MCP server.",
   "author": {
-    "name": "eno.vn",
+    "name": "ENO Company Limited",
     "email": "support@eno.vn"
   },
   "homepage": "https://eno.vn/developers/mcp",
@@ -15,7 +15,9 @@
     "marketplace",
     "ecommerce",
     "listings",
-    "storefront"
+    "rentals",
+    "storefront",
+    "catalogue"
   ],
   "logo": "assets/logo.png",
   "variables": {
@@ -24,7 +26,7 @@
       "ENO_API_KEY": {
         "type": "string",
         "title": "eno.vn API key",
-        "description": "Your shop's Partner API key (starts with eno_live_). Create one on eno.vn under Dashboard, Developers."
+        "description": "Your shop's Partner API key (starts with eno_live_). Create one on eno.vn under Dashboard › Developers. Searching works with any key; the shop tools act only for the key's shop."
       }
     },
     "required": [
