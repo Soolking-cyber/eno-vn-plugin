@@ -1,6 +1,6 @@
 # eno.vn for Claude Code and Cursor
 
-![eno.vn](claude/assets/logo.png)
+![eno.vn](claude/.claude-plugin/icon.png)
 
 [eno.vn](https://eno.vn) is a marketplace for expats and internationals in Vietnam: housing, jobs, vehicles, services and second-hand goods. This plugin connects your coding agent to eno.vn's hosted MCP server, so it can run your shop for you: create and edit listings, put a whole catalogue online in one call, mark items sold, read views and leads, and manage webhooks.
 
@@ -18,7 +18,8 @@ The key stays on your machine. Claude Code keeps it in secure storage and Cursor
 **Claude Code:** install the plugin, then enter your API key when Claude Code asks for it:
 
 ```
-/plugin install eno-vn --marketplace Soolking-cyber/eno-vn-plugin
+/plugin marketplace add Soolking-cyber/eno-vn-plugin
+/plugin install eno-vn@eno-vn
 ```
 
 **Cursor:** install the plugin, then open **Plugins → Configure** and set `ENO_API_KEY`.
