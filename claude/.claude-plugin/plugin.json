@@ -1,7 +1,7 @@
 {
   "name": "eno-vn",
   "displayName": "eno.vn",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Manage your eno.vn storefront from Claude Code: create and edit listings, sync a catalogue, read views and leads, and manage webhooks, through eno.vn's hosted MCP server.",
   "author": {
     "name": "eno.vn",
@@ -9,6 +9,7 @@
     "url": "https://eno.vn"
   },
   "homepage": "https://eno.vn/developers/mcp",
+  "icon": "./.claude-plugin/icon.png",
   "privacyPolicyUrl": "https://eno.vn/privacy",
   "documentationUrl": "https://eno.vn/developers/mcp",
   "supportUrl": "https://eno.vn/help",
