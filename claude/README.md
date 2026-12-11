@@ -2,27 +2,27 @@
 
 ![eno.vn](.claude-plugin/icon.png)
 
-[eno.vn](https://eno.vn) is a marketplace in Vietnam: rentals, motorbikes, furniture, electronics, services and jobs. This plugin connects Claude Code to eno.vn's hosted MCP server (`https://eno.vn/api/mcp`), so it can search the marketplace and run your eno.vn shop for you.
+[eno.vn](https://eno.vn) is a marketplace in Vietnam: rentals, motorbikes, furniture, electronics, services and jobs. This plugin connects Claude Code to eno.vn's hosted MCP server (`https://eno.vn/api/mcp`), so it can search the marketplace, answer your chats and offers, and run your eno.vn shop for you.
 
 ## What you need
 
-- A shop on eno.vn (a business account).
-- A Partner API key for that shop. Create one on eno.vn under **Dashboard → Developers**. It starts with `eno_live_`.
-
-The key stays on your machine. Claude Code keeps it in secure storage; it is sent only to `https://eno.vn/api/mcp` as a bearer token, and no tool takes it as an argument.
+An eno.vn account. Searching needs none; chats and offers need any eno.vn account; running a shop needs a business account with a shop.
 
 ## Setup
 
-Add the marketplace, install the plugin, then enter your API key when Claude Code asks for it:
+Add the marketplace and install the plugin:
 
 ```
 /plugin marketplace add Soolking-cyber/eno-vn-plugin
 /plugin install eno-vn@eno-vn
 ```
 
+Searching works straight away. To answer chats or run your shop, sign in: run `/mcp`, choose `plugin:eno-vn:eno-vn` and **Authenticate** (or run `claude mcp login plugin:eno-vn:eno-vn` in a terminal). eno.vn's sign-in opens in your browser: check that it names Claude Code, choose what to allow, and you are connected. Claude Code keeps the sign-in in secure storage; you can disconnect it at any time in Settings › Privacy on eno.vn.
+
 ## Try it
 
 - "Find a 2-bedroom apartment to rent in Thảo Điền under 25 million VND a month on eno.vn."
+- "Do I have unread messages on eno.vn?"
 - "Show my eno.vn listings and which ones are on sale."
 - "Mark my listing for the Honda Vision as sold."
 - "How many views and leads did my eno.vn shop get last week?"
@@ -40,14 +40,17 @@ Add the marketplace, install the plugin, then enter your API key when Claude Cod
 | `analytics_summary`, `analytics_listings` | Views and leads, for the shop and per listing per day |
 | `list_ads`, `get_ad_stats` | Your shop's ads on eno.vn and their results |
 | `list_webhooks`, `register_webhook`, `delete_webhook` | Signed events when your listings change |
+| `list_conversations`, `get_conversation`, `contact_seller`, `send_message` | Read and answer your chats; messages show starting "🤖 AI:" |
+| `make_offer`, `decline_offer` | Make or counter a price offer you confirm, or decline one; accepting stays your own step in the eno.vn app |
 | `search_docs`, `get_doc` | eno.vn's developer documentation |
 
-Each tool says whether it only reads or also changes your shop, so Claude asks you before a change. Everything is limited to the one shop behind the key and to the scopes the key was given. Messaging buyers and sellers needs a person's own eno.vn sign-in and is not available with an API key.
+Each tool is marked as read-only or as one that makes changes. It acts only for the account you signed in with and the permissions you allowed. eno.vn handles no payment: no tool buys, pays or takes money.
 
 ## Skills
 
 - `find-a-rental`: find a flat, house or room to rent and narrow the list down.
 - `sell-on-eno`: post, update, sync and measure your shop's listings.
+- `chat-and-offers`: read and answer your chats, and make, counter or decline offers.
 
 Full reference: [eno.vn/developers/mcp](https://eno.vn/developers/mcp).
 

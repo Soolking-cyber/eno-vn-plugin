@@ -9,13 +9,11 @@ The Claude Code plugin is in [`claude/`](claude) and the Cursor plugin in [`curs
 ## What you need
 
 - A shop on eno.vn.
-- A Partner API key for that shop. Create one on eno.vn under **Dashboard → Developers**. It starts with `eno_live_`.
-
-The key stays on your machine. Claude Code keeps it in secure storage and Cursor in its plugin settings; it is sent only to `https://eno.vn/api/mcp` as a bearer token, and no tool ever takes it as an argument.
+- For Cursor, a Partner API key for that shop. Create one on eno.vn under **Dashboard → Developers**. It starts with `eno_live_`. Cursor keeps it in its plugin settings; it is sent only to `https://eno.vn/api/mcp` as a bearer token, and no tool ever takes it as an argument. Claude Code signs in with your eno.vn account instead.
 
 ## Setup
 
-**Claude Code:** install the plugin, then enter your API key when Claude Code asks for it:
+**Claude Code:** install the plugin; to answer chats or run your shop, run `/mcp`, choose `plugin:eno-vn:eno-vn` and **Authenticate** to sign in with your eno.vn account (no API key; see [`claude/README.md`](claude/README.md)):
 
 ```
 /plugin marketplace add Soolking-cyber/eno-vn-plugin

@@ -1,8 +1,8 @@
 {
   "name": "eno-vn",
   "displayName": "eno.vn",
-  "version": "1.1.0",
-  "description": "Search eno.vn, a marketplace in Vietnam, and run your eno.vn shop from Claude Code: find listings to buy or rent, post and edit listings, sync a catalogue, read views, leads and ad results, and manage webhooks, through eno.vn's hosted MCP server.",
+  "version": "1.2.0",
+  "description": "Search eno.vn, a marketplace in Vietnam, answer your chats and offers, and run your eno.vn shop from Claude Code: find listings to buy or rent, post and edit listings, sync a catalogue, read views, leads and ad results, and manage webhooks, through eno.vn's hosted MCP server. You sign in with your eno.vn account; no API key.",
   "author": {
     "name": "eno.vn",
     "email": "support@eno.vn",
@@ -25,22 +25,10 @@
     "storefront",
     "catalogue"
   ],
-  "userConfig": {
-    "api_key": {
-      "type": "string",
-      "title": "eno.vn API key",
-      "description": "Your shop's Partner API key (starts with eno_live_). Create one on eno.vn under Dashboard, Developers. Searching works with any key; the shop tools act only for the key's shop.",
-      "required": true,
-      "sensitive": true
-    }
-  },
   "mcpServers": {
     "eno-vn": {
       "type": "http",
-      "url": "https://eno.vn/api/mcp",
-      "headers": {
-        "Authorization": "Bearer ${user_config.api_key}"
-      }
+      "url": "https://eno.vn/api/mcp"
     }
   }
 }
